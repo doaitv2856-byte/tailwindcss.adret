@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .category-item {
+            height: 108px;
+            border-right: 1px solid #f0f0f0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .category-item:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f5f5f5] font-sans">
+    <header class="bg-gradient-to-b from-[#ee4d2d] to-[#ff6533] text-white">
+        <div class="w-[1200px] mx-auto">
+            <div class="h-[34px] flex justify-between items-center text-[12px]">
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:opacity-80">Kênh Người Bán</a>
+                    <span class="w-[1px] h-3 bg-white/40"></span>
+                    <a href="#" class="hover:opacity-80">Tải ứng dụng</a>
+                    <span class="w-[1px] h-3 bg-white/40"></span>
+                    <span class="flex items-center gap-1">
+                        Kết nối
+                        <i class="fa-brands fa-facebook cursor-pointer hover:opacity-80 ml-1"></i>
+                        <i class="fa-brands fa-instagram cursor-pointer hover:opacity-80"></i>
+                    </span>
+                </div>
+                <div class="flex items-center gap-5">
+                    <div class="cursor-pointer hover:opacity-80 flex items-center gap-1">
+                        <i class="fa-regular fa-bell"></i> Thông Báo
+                    </div>
+                    <div class="cursor-pointer hover:opacity-80 flex items-center gap-1">
+                        <i class="fa-regular fa-circle-question"></i> Hỗ Trợ
+                    </div>
+                    <div class="cursor-pointer hover:opacity-80 flex items-center gap-1">
+                        <i class="fa-solid fa-globe"></i> Tiếng Việt <i class="fa-solid fa-chevron-down text-[8px]"></i>
+                    </div>
+                    <div class="cursor-pointer hover:opacity-80 flex items-center gap-1 font-medium">
+                        <i class="fa-solid fa-circle-user text-base"></i> Đăng Nhập
+                    </div>
+                </div>
+            </div>
+            <div class="h-[85px] flex items-center justify-between pt-1">
+                <!-- LOGO -->
+                <div class="w-[180px] flex items-center gap-2 cursor-pointer">
+                    <div
+                        class="w-[40px] h-[40px] border-2 border-white rounded-lg flex justify-center items-center text-[26px] font-bold">
+                        S
+                    </div>
+                    <span class="text-[30px] font-bold tracking-tight">Shopee</span>
+                </div>
+                <div class="flex-1 max-w-[840px] mx-4">
+                    <div class="h-[40px] bg-white rounded-sm p-[3px] flex items-center shadow-sm">
+                        <input type="text" placeholder="HOÀN 800.000 XU"
+                            class="flex-1 px-3 text-[13px] text-gray-700 outline-none">
+                        <button
+                            class="w-[60px] h-full bg-[#fb5533] hover:bg-[#f14b29] text-white rounded-sm transition">
+                            <i class="fa-solid fa-magnifying-glass text-[15px]"></i>
+                        </button>
+                    </div>
+                    <div
+                        class="flex items-center gap-3 mt-1 text-[11px] text-white/90 overflow-hidden whitespace-nowrap">
+                        <a href="#" class="hover:text-white">Phụ Kiện Robot Hút Bụi</a>
+                        <a href="#" class="hover:text-white">Ecovacs</a>
+                        <a href="#" class="hover:text-white">Giày Thể Thao Nữ</a>
+                        <a href="#" class="hover:text-white">Bếp Công Nghiệp</a>
+                        <a href="#" class="hover:text-white">Giày Tennis Nam</a>
+                        <a href="#" class="hover:text-white">Tông Đơ Cắt Tóc</a>
+                    </div>
+                </div>
+                <div class="w-[90px] flex justify-center items-center text-[24px] cursor-pointer hover:opacity-90">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="w-[1200px] mx-auto bg-white mt-4 shadow-sm">
+        <section class="p-4">
+            <div class="flex gap-2 h-[210px]">
+                <div
+                    class="w-[65%] bg-gradient-to-r from-[#0d3d95] via-[#1767d4] to-[#1685e8] rounded-sm relative overflow-hidden p-6 text-white flex flex-col justify-between">
+                    <div>
+                        <span
+                            class="inline-block bg-[#df4b28] px-3 py-0.5 rounded-full font-bold text-[14px]">Shopee</span>
+                        <h1 class="text-[32px] font-bold leading-tight mt-1">Sinh Viên</h1>
+                        <p class="text-[12px] opacity-90">HỌC VUI HƠN • MUA HỜI • TRẢI NGHIỆM HAY</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-blue-900/60 border border-blue-300/40 px-3 py-1 rounded-md text-center">
+                            <div class="text-[9px]">MIỄN PHÍ</div>
+                            <b class="text-[14px]">3 THÁNG</b>
+                        </div>
+                        <div class="bg-red-600 border border-white/50 px-3 py-1 rounded-md text-center">
+                            <div class="text-[9px]">MIỄN PHÍ</div>
+                            <b class="text-[14px]">12 THÁNG</b>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-[35%] flex flex-col gap-2">
+                    <div class="flex-1 bg-gradient-to-r from-[#f04424] to-[#ff7b16] rounded-sm p-4 relative text-white">
+                        <h2 class="text-[15px] font-bold">SĂN ƯU ĐÃI</h2>
+                        <p class="text-[11px]">DEAL HOT MỖI NGÀY</p>
+                        <span class="absolute right-4 bottom-3 text-yellow-300 font-extrabold text-[28px]">0Đ</span>
+                    </div>
+                    <div class="flex-1 bg-gradient-to-r from-[#ad0f08] to-[#ed2819] rounded-sm p-4 relative text-white">
+                        <h2 class="text-[15px] font-bold">SĂN XU</h2>
+                        <p class="text-[11px]">GIAO NHANH - GIẢM SỐC</p>
+                        <span class="absolute right-4 bottom-2 text-yellow-300 font-extrabold text-[32px]">0Đ</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="border-t border-gray-100">
+            <div class="h-[42px] flex items-center px-4 border-b border-gray-100">
+                <h2 class="text-[13px] font-medium text-gray-500 uppercase tracking-wide">Danh Mục</h2>
+            </div>
+            <div class="grid grid-cols-10 text-[12px] text-gray-700">
+                <div class="category-item">
+                    <div
+                        class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-500 text-lg">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <p class="text-center">Thời Trang Nam</p>
+                </div>
+                <div class="category-item">
+                    <div
+                        class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 text-lg">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <p class="text-center">Điện Thoại</p>
+                </div>
+                <div class="category-item">
+                    <div
+                        class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-green-600 text-lg">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <p class="text-center">Thiết Bị Điện Tử</p>
+                </div>
+                <div class="category-item">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-50 flex items-center justify-center text-purple-600 text-lg">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <p class="text-center">Máy Tính & Laptop</p>
+                </div>
+                <div class="category-item">
+                    <div class="w-10 h-10 rounded-full bg-red-50 flex items-center justify-center text-red-500 text-lg">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <p class="text-center">Máy Ảnh</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
